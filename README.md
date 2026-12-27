@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aruukhan 👋
 
-<!--
-**Aruukhan3412/Aruukhan3412** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Product | Master of Computing @ NUS
 
-Here are some ideas to get you started:
+I design and build AI-powered tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [**SpecLens**](https://github.com/aruukhan3412/speclens-demo/blob/main/README.en.md): finds conflicts between product documents
+- **Mongolex**: a web dictionary for Mongolian, English and Chinese, styled like an old electronic dictionary
+- [**Show Me Your Agent**](https://github.com/x-uan-ya/Show-me-your-agents): turns customer feedback into marketing plans (team project, NUS hackathon)
+
+## Currently Exploring
+
+- AI product management
+- AI evaluation
+- AI-assisted coding
+
+## Tools
+
+Claude Code · Codex · GitHub · Python · SQL
+
+## Open To
+
+AI product manager internships
