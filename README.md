@@ -1,6 +1,6 @@
 # Hi, I'm Aruukhan 👋
 
-AI Product | Master of Computing @ NUS
+Product | Master of Computing @ NUS
 
 I design and build AI-powered tools.
 
@@ -12,7 +12,7 @@ I design and build AI-powered tools.
 
 ## Currently Exploring
 
-- AI product management
+- Product management
 - AI evaluation
 - AI-assisted coding
 
@@ -22,4 +22,4 @@ Claude Code · Codex · GitHub · Python · SQL
 
 ## Open To
 
-AI product manager internships
+Product manager internships
